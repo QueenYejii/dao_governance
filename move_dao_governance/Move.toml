@@ -1,0 +1,10 @@
+[package]
+name = "MoveDaoGovernance"
+version = "0.1.0"
+edition = "2024.beta"
+
+[addresses]
+dao_addr = "0x30"
+
+[dependencies]
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework/", rev = "mainnet" }
